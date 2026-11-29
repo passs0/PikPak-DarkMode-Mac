@@ -2,13 +2,12 @@
 
 <p align="center">
   <strong>Seamless Adaptive Dark Mode for PikPak on macOS</strong><br/>
-  Automatic real-time system theme tracking, zero startup white flashes, and lossless media preservation for the official PikPak desktop app.
+  Pure Swift CLI with zero runtime dependencies — automatic system theme tracking, zero startup white flashes, and lossless media preservation.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/macOS-Apple%20Silicon%20%26%20Intel-black?logo=apple" alt="macOS" />
-  <img src="https://img.shields.io/badge/target-PikPak%20Desktop-007AFF" alt="Target" />
-  <img src="https://img.shields.io/badge/engine-Electron%20%7C%20Dark%20Reader-blue" alt="Engine" />
+  <a href="https://github.com/passs0/PikPak-DarkMode-Mac/releases/latest"><img src="https://img.shields.io/github/v/release/passs0/PikPak-DarkMode-Mac?label=Latest%20Release&color=007AFF" alt="Latest Release" /></a>
+  <img src="https://img.shields.io/badge/macOS-13.0%2B%20%7C%20Apple%20Silicon%20%26%20Intel-black?logo=apple" alt="macOS 13.0+" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License" /></a>
 </p>
 
@@ -16,19 +15,26 @@
 
 ## What it does
 
-- **System-Adaptive:** Follows your macOS Appearance setting in real time without restarting the app.
+- **System-Adaptive:** Follows your macOS Appearance setting in real time without restarting PikPak.
 - **Zero White Flashes:** Injects instant dark background styles (`#181a1b`) into window chrome and initial HTML loading screens.
-- **Media Preservation:** Preserves natural colors for videos, images, avatars, and thumbnails via Dark Reader.
-- **Auto Integrity & Signing:** Recalculates `ElectronAsarIntegrity` SHA-256 hashes in `Info.plist` and re-signs `PikPak.app` with `codesign`.
-- **Single-File Standalone:** Self-contained executable with embedded Dark Reader (only requires Node.js / `npx` for `@electron/asar`).
+- **Media Preservation:** Preserves natural colors for videos, images, avatars, and thumbnails via embedded Dark Reader.
+- **Pure Swift ASAR Patcher:** Patches `app.asar` directly in-memory, recalculates `ElectronAsarIntegrity` SHA-256 hashes in `Info.plist`, and re-signs `PikPak.app` — **no Python or Node.js required**.
 
 ## Install
 
-Requires Node.js (`npx`). Install the standalone command to `~/bin/` and run it (re-run anytime after PikPak auto-updates):
+Download **`patch-pikpak-darkmode`** from [Releases](https://github.com/passs0/PikPak-DarkMode-Mac/releases/latest) into `~/bin/` and run it (re-run anytime after PikPak auto-updates):
 
 ```zsh
-mkdir -p ~/bin && curl -fsSL https://raw.githubusercontent.com/passs0/PikPak-DarkMode-Mac/main/patch-pikpak-darkmode -o ~/bin/patch-pikpak-darkmode && chmod +x ~/bin/patch-pikpak-darkmode
+mkdir -p ~/bin && curl -fsSL https://github.com/passs0/PikPak-DarkMode-Mac/releases/latest/download/patch-pikpak-darkmode -o ~/bin/patch-pikpak-darkmode && chmod +x ~/bin/patch-pikpak-darkmode
 ~/bin/patch-pikpak-darkmode --force --launch
+```
+
+Or build from source:
+
+```zsh
+git clone https://github.com/passs0/PikPak-DarkMode-Mac.git && cd PikPak-DarkMode-Mac
+./scripts/build.sh
+./build/patch-pikpak-darkmode --force --launch
 ```
 
 | Flag | Description |
@@ -51,4 +57,4 @@ Built with [Google Antigravity](https://antigravity.google) — 100% AI-written 
 
 ## License
 
-Released under the [MIT License](LICENSE). Powered by [Dark Reader](https://github.com/darkreader/darkreader) and `@electron/asar`. Not affiliated with PikPak.
+Released under the [MIT License](LICENSE). Powered by [Dark Reader](https://github.com/darkreader/darkreader). Not affiliated with PikPak.
