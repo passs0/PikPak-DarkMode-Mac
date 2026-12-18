@@ -1,8 +1,7 @@
 <h1 align="center">PikPak-DarkMode-Mac</h1>
 
 <p align="center">
-  <strong>Seamless Adaptive Dark Mode for PikPak on macOS</strong><br/>
-  Pure Swift CLI with zero runtime dependencies — automatic system theme tracking, zero startup white flashes, and lossless media preservation.
+  Pure Swift dark mode patcher for PikPak on macOS — automatic system theme tracking, no startup white flashes, and zero external runtimes.
 </p>
 
 <p align="center">
@@ -53,8 +52,9 @@ xattr -cr /Applications/PikPak.app && codesign --force --deep --sign - /Applicat
 
 ## Credits
 
-Built with [Google Antigravity](https://antigravity.google) — 100% AI-written code and docs, steered and tested by hand.
+- Powered by [Dark Reader](https://github.com/darkreader/darkreader). Not affiliated with PikPak.
+- Built with [Google Antigravity](https://antigravity.google) — 100% AI-written code and docs, steered and tested by hand.
 
 ## License
 
-Released under the [MIT License](LICENSE). Powered by [Dark Reader](https://github.com/darkreader/darkreader). Not affiliated with PikPak.
+[MIT](LICENSE)
