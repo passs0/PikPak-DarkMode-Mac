@@ -1,4 +1,4 @@
-<h1 align="center">PikPak-DarkMode-Mac</h1>
+<h1 align="center">PikPak Dark Mode</h1>
 
 <p align="center">
   Pure Swift dark mode patcher for PikPak on macOS — automatic system theme tracking, no startup white flashes, and zero external runtimes.
