@@ -1,4 +1,4 @@
-name: Build & Release PikPak-DarkMode-Mac
+name: Build & Release PikPakDarkMode
 
 on:
   push:
