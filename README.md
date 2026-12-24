@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/passs0/PikPakDarkMode/releases/latest"><img src="https://img.shields.io/github/v/release/passs0/PikPakDarkMode?label=Latest%20Release&color=007AFF" alt="Latest Release" /></a>
+  <a href="https://github.com/passs0/pikpak-dark-mode/releases/latest"><img src="https://img.shields.io/github/v/release/passs0/pikpak-dark-mode?label=Latest%20Release&color=007AFF" alt="Latest Release" /></a>
   <img src="https://img.shields.io/badge/macOS-13.0%2B%20%7C%20Apple%20Silicon%20%26%20Intel-black?logo=apple" alt="macOS 13.0+" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License" /></a>
 </p>
@@ -21,17 +21,17 @@
 
 ## Install
 
-Download **`patch-pikpak-darkmode`** from [Releases](https://github.com/passs0/PikPakDarkMode/releases/latest) into `~/bin/` and run it (re-run anytime after PikPak auto-updates):
+Download **`patch-pikpak-darkmode`** from [Releases](https://github.com/passs0/pikpak-dark-mode/releases/latest) into `~/bin/` and run it (re-run anytime after PikPak auto-updates):
 
 ```zsh
-mkdir -p ~/bin && curl -fsSL https://github.com/passs0/PikPakDarkMode/releases/latest/download/patch-pikpak-darkmode -o ~/bin/patch-pikpak-darkmode && chmod +x ~/bin/patch-pikpak-darkmode
+mkdir -p ~/bin && curl -fsSL https://github.com/passs0/pikpak-dark-mode/releases/latest/download/patch-pikpak-darkmode -o ~/bin/patch-pikpak-darkmode && chmod +x ~/bin/patch-pikpak-darkmode
 ~/bin/patch-pikpak-darkmode --force --launch
 ```
 
 Or build from source:
 
 ```zsh
-git clone https://github.com/passs0/PikPakDarkMode.git && cd PikPakDarkMode
+git clone https://github.com/passs0/pikpak-dark-mode.git && cd pikpak-dark-mode
 ./scripts/build.sh
 ./build/patch-pikpak-darkmode --force --launch
 ```
